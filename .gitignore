@@ -1,0 +1,19 @@
+# Ambientes e cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dados brutos e arquivos locais pesados
+*.db
+*.sqlite
+*.duckdb
+*.parquet
+*.zip
+data/raw/
+
+# Temporários do Office / SO
+~$*
+Thumbs.db
+.DS_Store
